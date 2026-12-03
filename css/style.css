@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* flex s'apllique au parent */
+
+h1 {
+  color: red;
+}
+
+header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.entete {
+  display: flex;
+}
+.lien {
+  display: flex;
+  align-items: flex-start;
+}

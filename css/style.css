@@ -6,18 +6,278 @@
 /* flex s'apllique au parent */
 
 h1 {
-  color: red;
+  color: #2b1d14;
 }
 
 header {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
+  background-color: #f1dfc8;
+  color: #2b1d14;
+  align-items: center;
+  margin-bottom: 20px;
 }
+
 .entete {
   display: flex;
+  gap: 20px;
 }
-.lien {
+
+nav {
   display: flex;
   align-items: flex-start;
+  font-size: 28px;
+  gap: 29px;
+  padding-right: 20px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+.image {
+  display: flex;
+  flex-direction: row;
+}
+img {
+  height: 100px;
+}
+.boite {
+  display: flex;
+  flex-direction: row;
+}
+.sous-boite {
+  display: flex;
+  flex-direction: column;
+}
+.fin {
+  display: flex;
+  flex-direction: column;
+}
+p {
+  color: black;
+}
+footer {
+  background-color: #f1dfc8;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  color: white;
+  padding: 12px;
+  margin-top: 15px;
+}
+
+.mega-boite {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+  /* margin-left: 28px;
+  margin-right: 28px; */
+}
+h1 {
+  display: flex;
+  align-items: center;
+}
+.line {
+  color: #6b3a1f;
+}
+h2 {
+  color: black;
+}
+section {
+  display: flex;
+  flex-direction: row;
+  background-color: burlywood;
+  margin-left: 10%;
+  margin-right: 10%;
+  gap: 16px;
+  padding: 40px 20px;
+  /* petits arrondis : 12px */
+  /* grands arrondis : 24px */
+  border-radius: 12px;
+}
+
+.section-paragraphe {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+}
+
+.premier {
+  width: 320px;
+  height: auto;
+  margin-left: 10px;
+  border-radius: 12px;
+}
+.second {
+  margin-top: 20px;
+  background-color: #f1dfc8;
+  font-size: 28px;
+  border: solid black;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding: 20px;
+  border-radius: 24px;
+}
+
+.dernier {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.fin {
+  display: flex;
+  flex-direction: column;
+  border: solid black;
+  border-radius: 14px;
+  padding: 20px;
+}
+.ranger {
+  display: flex;
+  flex-direction: column;
+}
+.reparation {
+  display: flex;
+  flex-direction: column;
+}
+.vitesse {
+  display: flex;
+  flex-direction: column;
+}
+
+.formules {
+  display: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+}
+
+.formule {
+  width: 60%;
+  border: 2px solid black;
+  margin: 40px 0;
+  background-color: #fbf6ef;
+  padding: 39px;
+  border-radius: 14px;
+  gap: 40px;
+  font-size: 23px;
+}
+
+.formule-contenu {
+  display: flex;
+  justify-content: space-around;
+  /* border: 2px dashed blue; */
+  gap: 40px;
+  align-items: center;
+  font-size: 23px;
+  margin-top: 25px;
+}
+
+.formule-image {
+  width: 200px;
+}
+.final {
+  display: flex;
+  flex-direction: row;
+}
+.occa {
+  width: 300px;
+  height: 280px;
+  border: solid #6b3a1f;
+  border-radius: 14px;
+}
+
+.main-second {
+  margin-left: 25px;
+  margin-right: 25x;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+/* .last {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; */
+
+.last-occa {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.debut {
+  border: solid black;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.milieux {
+  border: solid black;
+  border-radius: 14px;
+  padding: 20px;
+}
+@media only screen and (max-width: 445px) {
+  .image {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .mega-boite {
+    flex-direction: column;
+  }
+  section {
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+  }
+  .final {
+    flex-direction: column;
+  }
+  header {
+    flex-direction: column;
+    padding: 45px;
+  }
+  footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .formule-contenu {
+    width: 90%;
+    flex-direction: column;
+  }
+  nav {
+    margin-top: 20px;
+  }
+  .section-paragraphe {
+    justify-content: center;
+    width: 80%;
+  }
+  .second {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+  }
+  .main-second {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .milieux {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .fin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .debut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .formule {
+    width: 85%;
+  }
 }
